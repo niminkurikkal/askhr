@@ -1,3 +1,5 @@
+flask
+groq
 chromadb
 python-dotenv
-google-generativeai
+gunicorn
