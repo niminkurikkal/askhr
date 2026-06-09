@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AskHR — Register</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 50px 40px;
+      width: 400px;
+    }
+    .logo { font-size: 36px; text-align: center; margin-bottom: 10px; }
+    h1 { color: #fff; font-size: 24px; text-align: center; margin-bottom: 5px; }
+    .subtitle { color: rgba(255,255,255,0.5); font-size: 13px; text-align: center; margin-bottom: 30px; }
+    .input-group { margin-bottom: 18px; }
+    label { color: rgba(255,255,255,0.7); font-size: 13px; margin-bottom: 7px; display: block; }
+    input, select {
+      width: 100%; padding: 13px 16px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px; color: #fff;
+      font-size: 14px; outline: none; transition: border 0.2s;
+    }
+    select option { background: #1a1a2e; }
+    input:focus, select:focus { border-color: #4f8ef7; }
+    button {
+      width: 100%; padding: 14px;
+      background: linear-gradient(135deg, #4f8ef7, #7c5cbf);
+      border: none; border-radius: 10px;
+      color: #fff; font-size: 15px;
+      font-weight: 600; cursor: pointer;
+      margin-top: 8px; transition: opacity 0.2s;
+    }
+    button:hover { opacity: 0.9; }
+    .error {
+      background: rgba(255,80,80,0.15);
+      border: 1px solid rgba(255,80,80,0.3);
+      color: #ff8080; padding: 12px;
+      border-radius: 10px; margin-bottom: 18px; font-size: 13px;
+    }
+    .success {
+      background: rgba(80,255,120,0.15);
+      border: 1px solid rgba(80,255,120,0.3);
+      color: #80ffaa; padding: 12px;
+      border-radius: 10px; margin-bottom: 18px; font-size: 13px;
+    }
+    .login-link { text-align: center; margin-top: 20px; }
+    .login-link a { color: #4f8ef7; text-decoration: none; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">📝</div>
+    <h1>Create Account</h1>
+    <p class="subtitle">Register to access AskHR</p>
+
+    {% if error %}
+    <div class="error">❌ {{ error }}</div>
+    {% endif %}
+    {% if success %}
+    <div class="success">✅ {{ success }}</div>
+    {% endif %}
+
+    <form method="POST" action="/register">
+      <div class="input-group">
+        <label>Employee ID</label>
+        <input type="text" name="employee_id" placeholder="e.g. E004" autocomplete="off" required/>
+      </div>
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="e.g. Nimin Thomas" required/>
+      </div>
+      <div class="input-group">
+        <label>Department</label>
+        <select name="department" required>
+          <option value="" disabled selected>Select your department</option>
+          <option>Engineering</option>
+          <option>HR</option>
+          <option>Finance</option>
+          <option>Data Analytics</option>
+          <option>Marketing</option>
+          <option>Operations</option>
+          <option>Sales</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Minimum 6 characters" required/>
+      </div>
+      <button type="submit">Create Account →</button>
+    </form>
+
+    <div class="login-link">
+      <a href="/">Already have an account? Sign in</a>
+    </div>
+  </div>
+</body>
+</html>

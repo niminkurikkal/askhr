@@ -1,0 +1,173 @@
+{
+    "E001": {
+        "name": "Arjun Menon",
+        "password": "arjun123",
+        "department": "Engineering",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 4
+            },
+            "sick": {
+                "total": 8,
+                "used": 1
+            },
+            "earned": {
+                "total": 15,
+                "used": 5
+            }
+        }
+    },
+    "E002": {
+        "name": "Priya Nair",
+        "password": "priya456",
+        "department": "HR",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 2
+            },
+            "sick": {
+                "total": 8,
+                "used": 3
+            },
+            "earned": {
+                "total": 15,
+                "used": 10
+            }
+        }
+    },
+    "E003": {
+        "name": "Rahul Sharma",
+        "password": "rahul789",
+        "department": "Finance",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 2
+            }
+        }
+    },
+    "E006": {
+        "name": "NIMIN KURIKKAL MP",
+        "password": "NIMIN123",
+        "department": "Finance",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 0
+            }
+        }
+    },
+    "E007": {
+        "name": "Saneera PP",
+        "password": "SANI123",
+        "department": "Marketing",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 0
+            }
+        }
+    },
+    "E005": {
+        "name": "NIMIN KURIKKAL MP",
+        "password": "nimin123",
+        "department": "Data Analytics",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 0
+            }
+        }
+    },
+    "E0010": {
+        "name": "NIHAN ",
+        "password": "nihan@123",
+        "department": "Sales",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 0
+            }
+        }
+    },
+    "E0011": {
+        "name": "Nyla",
+        "password": "nyla123",
+        "department": "Data Analytics",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 0
+            }
+        }
+    },
+    "E0012": {
+        "name": "fathima",
+        "password": "fath123",
+        "department": "Finance",
+        "leaves": {
+            "casual": {
+                "total": 12,
+                "used": 0
+            },
+            "sick": {
+                "total": 8,
+                "used": 0
+            },
+            "earned": {
+                "total": 15,
+                "used": 0
+            }
+        }
+    }
+}
